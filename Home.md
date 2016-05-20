@@ -9,3 +9,7 @@
 
 * [Repository link](https://github.com/icsi-berkeley/ecg_grammars)
 * [Wiki link](https://github.com/icsi-berkeley/ecg_grammars/wiki)
+
+# ECG Workbench
+
+* [Repository link](https://github.com/icsi-berkeley/workbench-release)

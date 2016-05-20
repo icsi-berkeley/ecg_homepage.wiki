@@ -1,1 +1,1 @@
-Welcome to the homepage wiki!
+![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)

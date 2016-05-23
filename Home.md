@@ -1,6 +1,6 @@
 # About
 
-
+Natural Language Understanding (NLU) refers to the machine comprehension of language without human intervention[^1]; the machine receives language as input, and produces some action as output. 
 
 ![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)
 
@@ -17,3 +17,6 @@
 # ECG Workbench
 
 * [Repository link](https://github.com/icsi-berkeley/workbench-release)
+
+
+[^1]Test

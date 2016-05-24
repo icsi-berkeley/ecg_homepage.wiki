@@ -23,5 +23,6 @@ TBD
 # ECG Workbench
 
 * [Repository link](https://github.com/icsi-berkeley/workbench-release)
+* [Wiki link](https://github.com/icsi-berkeley/workbench-release/wiki)
 
 

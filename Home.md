@@ -10,10 +10,10 @@ We have devised a general, modular system for natural language understanding (se
 
 TBD
 
-# Framework
+# ECG Framework
 
-* [Repository link](https://github.com/icsi-berkeley/framework_code)
-* [Wiki link](https://github.com/icsi-berkeley/framework_code/wiki)
+* [Repository link](https://github.com/icsi-berkeley/ecg_framework_code)
+* [Wiki link](https://github.com/icsi-berkeley/ecg_framework_code/wiki)
 
 # ECG Grammars
 

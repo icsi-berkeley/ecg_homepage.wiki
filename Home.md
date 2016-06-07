@@ -25,4 +25,9 @@ TBD
 * [Repository link](https://github.com/icsi-berkeley/workbench-release)
 * [Wiki link](https://github.com/icsi-berkeley/workbench-release/wiki)
 
+# ECG Robot Demo
+
+* [Repository link](https://github.com/icsi-berkeley/ecg_robot_code)
+* [Wiki link](https://github.com/icsi-berkeley/ecg_robot_code/wiki)
+
 

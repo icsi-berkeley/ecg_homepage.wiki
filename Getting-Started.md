@@ -43,4 +43,15 @@ For more information about using the ECG Workbench and viewing SemSpecs, check o
 
 # Viewing N-tuples from Existing Grammars
 
-If your 
+If your primary interest is in viewing the n-tuple data structure, which is the foundational communication paradigm for our [natural language understanding system](https://github.com/icsi-berkeley/ecg_framework_code/wiki), then you will need at least:
+
+1. [ECG Grammars](https://github.com/icsi-berkeley/ecg_grammars)
+2. [ECG Framework](https://github.com/icsi-berkeley/ecg_framework_code)
+
+For the first, see [above](#ecg-grammars) for information on cloning the ECG Grammars repository.
+
+### ECG Framework
+
+The ECG Framework repository contains code for the core modules
+
+See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for information on running the system; [this section](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#visualizing-n-tuples) explicitly covers the scripts required to view JSON n-tuples. 

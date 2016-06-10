@@ -1,1 +1,37 @@
-TBD
+contact: <seantrott@icsi.berkeley.edu>
+
+***
+
+Depending on your interests, you'll need to download/clone different repositories of the [general ECG system](https://github.com/icsi-berkeley/ecg_homepage/wiki). This page attempts to enumerate the main interests, as well as the required repositories and dependencies for each.
+
+# Grammar Design and Viewing Semantic Specifications
+
+If your primary interest is in viewing and modifying Embodied Construction Grammar (ECG), you may not need to download the rest of the "full-path" system. Instead, you'll need to clone the following repositories:
+
+1. [ECG Grammars](https://github.com/icsi-berkeley/ecg_grammars)
+2. [ECG Workbench Release](https://github.com/icsi-berkeley/ecg_workbench_release)
+
+### ECG Grammars
+
+The first is a repository of hand-built ECG grammars. These grammars are necessary for the ECG Analyzer to produce a Semantic Specification (SemSpec) of an input utterance. To clone this repository, navigate to the directory of your choice and enter the following command:
+
+`git clone https://github.com/icsi-berkeley/ecg_grammars`
+
+This will create a new folder called `ecg_grammars` on your machine, located in the directory in which you entered the command. If there are updates to the origin repository, you can retrieve them with the following commands:
+
+`cd ecg_grammars`  
+`git pull`
+
+### ECG Workbench
+
+The ECG Workbench is a tool for editing ECG grammars and visualizing SemSpecs (more info [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki)). To clone this repository, navigate to the directory of your choice (ideally the same directory in which you'll cloned the _ecg_grammars_ repository) and enter this command:
+
+`git clone https://github.com/icsi-berkeley/ecg_workbench_release`
+
+This will create a new folder called `ecg_workbench_release`. It's a large repository, so it may take longer to clone than the `ecg_grammars` repository. Once it's finished, you'll have access to the ECG Workbench. By default, this repository comes with three models of the workbench, built for different platforms:
+
+1. Linux 
+2. Mac OS X
+3. Windows 
+
+In the `ecg_workbench_release` folder, open up the `workbench` directory, and then navigate into the folder corresponding to your machine. 

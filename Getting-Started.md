@@ -52,6 +52,10 @@ For the first, see [above](#ecg-grammars) for information on cloning the ECG Gra
 
 ### ECG Framework
 
-The ECG Framework repository contains code for the core modules
+The ECG Framework repository contains code for the core modules of our NLU system. It requires the ECG Grammars repository to run, as well as [other dependencies](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements). Once you've cloned `ecg_grammars`, clone the `ecg_framework_code` repository in the same directory:
+
+`git clone https://github.com/icsi-berkeley/ecg_framework_code`
 
 See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for information on running the system; [this section](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#visualizing-n-tuples) explicitly covers the scripts required to view JSON n-tuples. 
+
+For a general wiki on the framework, see [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki). 

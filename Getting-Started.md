@@ -35,3 +35,7 @@ This will create a new folder called `ecg_workbench_release`. It's a large repos
 3. Windows 
 
 In the `ecg_workbench_release` folder, open up the `workbench` directory, and then navigate into the folder corresponding to your machine. 
+
+# Viewing N-tuples from Existing Grammars
+
+

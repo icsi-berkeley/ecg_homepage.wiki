@@ -37,8 +37,10 @@ This will create a new folder called `ecg_workbench_release`. It's a large repos
 2. Mac OS X
 3. Windows 
 
-In the `ecg_workbench_release` folder, open up the `workbench` directory, and then navigate into the folder corresponding to your machine. 
+In the `ecg_workbench_release` folder, open up the `workbench` directory, and then navigate into the folder corresponding to your machine. Open up the application.
+
+For more information about using the ECG Workbench and viewing SemSpecs, check out [additional documentation](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Viewing-SemSpecs).
 
 # Viewing N-tuples from Existing Grammars
 
-
+If your 

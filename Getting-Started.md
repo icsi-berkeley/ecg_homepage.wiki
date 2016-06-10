@@ -7,6 +7,8 @@ Depending on your interests, you'll need to download/clone different repositorie
 * [Grammar Design](#grammar-design-and-viewing-semantic-specifications)
 * [Viewing N-tuples](#viewing-n-tuples-from-existing-grammars)
 
+***
+
 # Grammar Design and Viewing Semantic Specifications
 
 If your primary interest is in viewing and modifying Embodied Construction Grammar (ECG), you may not need to download the rest of the "full-path" system. This is the functionality of earlier ECG releases. Instead, you'll need to clone the following repositories:

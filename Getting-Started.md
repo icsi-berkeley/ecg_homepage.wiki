@@ -62,6 +62,10 @@ The ECG Framework repository contains code for the core modules of our NLU syste
 
 See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for information on running the system; [this section](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#visualizing-n-tuples) explicitly covers the scripts required to view JSON n-tuples. 
 
+As mentioned [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirement), you'll want to point your PYTHONPATH (in your `.bash_profile`) the following:
+
+`export PYTHONPATH = {PATH_TO_FRAMEWORK}/src/main:PYTHONPATH
+
 For a general wiki on the framework, see [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki). 
 
 # Using a Text-Based Robot Demo

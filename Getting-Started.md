@@ -20,7 +20,7 @@ If your primary interest is in viewing and modifying Embodied Construction Gramm
 
 The first is a repository of hand-built ECG grammars. These grammars are necessary for the ECG Analyzer to produce a Semantic Specification (SemSpec) of an input utterance. To clone this repository, navigate to the directory of your choice and enter the following command:
 
-`git clone https://github.com/icsi-berkeley/ecg_grammars`
+`git clone https://github.com/icsi-berkeley/ecg_grammars.git`
 
 This will create a new folder called `ecg_grammars` on your machine, located in the directory in which you entered the command. If there are updates to the origin repository, you can retrieve them with the following commands:
 
@@ -31,7 +31,7 @@ This will create a new folder called `ecg_grammars` on your machine, located in 
 
 The ECG Workbench is a tool for editing ECG grammars and visualizing SemSpecs (more info [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki)). To clone this repository, navigate to the directory of your choice (ideally the same directory in which you'll cloned the _ecg_grammars_ repository) and enter this command:
 
-`git clone https://github.com/icsi-berkeley/ecg_workbench_release`
+`git clone https://github.com/icsi-berkeley/ecg_workbench_release.git`
 
 This will create a new folder called `ecg_workbench_release`. It's a large repository, so it may take longer to clone than the `ecg_grammars` repository. Once it's finished, you'll have access to the ECG Workbench. By default, this repository comes with three models of the workbench, built for different platforms:
 
@@ -56,7 +56,7 @@ For the first, see [above](#ecg-grammars) for information on cloning the ECG Gra
 
 The ECG Framework repository contains code for the core modules of our NLU system. It requires the ECG Grammars repository to run, as well as [other dependencies](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirements). Once you've cloned `ecg_grammars`, clone the `ecg_framework_code` repository in the same directory:
 
-`git clone https://github.com/icsi-berkeley/ecg_framework_code`
+`git clone https://github.com/icsi-berkeley/ecg_framework_code.git`
 
 See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for information on running the system; [this section](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#visualizing-n-tuples) explicitly covers the scripts required to view JSON n-tuples. 
 

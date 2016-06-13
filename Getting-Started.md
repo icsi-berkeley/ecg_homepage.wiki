@@ -6,6 +6,8 @@ Depending on your interests, you'll need to download/clone different repositorie
 
 * [Grammar Design](#grammar-design-and-viewing-semantic-specifications)
 * [Viewing N-tuples](#viewing-n-tuples-from-existing-grammars)
+* [Text-based Robot Demo](#using-a-text-based-robot-demo)
+* [Simulated Robot Demo](#using-a-simulated-robot-demo)
 
 ***
 
@@ -64,8 +66,33 @@ For a general wiki on the framework, see [here](https://github.com/icsi-berkeley
 
 # Using a Text-Based Robot Demo
 
+We have created a text-based demo that allows a user to type commands and questions into a Terminal prompt, and receive either answers or printed-out information about the robot's movements, e.g.:
+
+`> Robot1, move to the big red box!`  
+`FED1_ProblemSolver: robot1_instance is moving to (6.0, 6.0, 0.0)`
+
+If you're interested in using this, you'll need at least the following three repositories:
+
+1. [ECG Grammars](https://github.com/icsi-berkeley/ecg_grammars)
+2. [ECG Framework](https://github.com/icsi-berkeley/ecg_framework_code)
+3. [ECG Robot Code](https://github.com/icsi-berkeley/ecg_robot_code)
+
+The [instructions here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo) provide an overview for installing, setting up, and running the demo.
+
 # Using a Simulated Robot Demo
+
+We have also used this NLU system for a simulated robot demo ([video](https://www.youtube.com/watch?v=mffl4-FqZaU)). The bulk of this work was done using the Morse robotics simulator, but we have also implemented a version in ROS.
+
+For both simulations, you'll need the following repositories:
+
+1. [ECG Grammars](https://github.com/icsi-berkeley/ecg_grammars)
+2. [ECG Framework](https://github.com/icsi-berkeley/ecg_framework_code)
+3. [ECG Robot Code](https://github.com/icsi-berkeley/ecg_robot_code)
 
 ## Morse
 
+If you're interested in running the system with the Morse simulator, you'll want to follow the [installation instructions here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo).
+
 ## ROS
+
+TBD...

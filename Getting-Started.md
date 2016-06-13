@@ -64,7 +64,7 @@ See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for
 
 As mentioned [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#system-requirement), you'll want to point your PYTHONPATH (in your `.bash_profile`) the following:
 
-`export PYTHONPATH = {PATH_TO_FRAMEWORK}/src/main:PYTHONPATH`
+`export PYTHONPATH = {PATH_TO_FRAMEWORK}/src/main:{$PYTHONPATH}`
 
 For a general wiki on the framework, see [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki). 
 

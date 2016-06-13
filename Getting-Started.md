@@ -103,4 +103,4 @@ If you're interested in running the system with the Morse simulator, you'll want
 
 ## ROS
 
-TBD...
+For information on how to install and run our ROS demo, check out [these instructions](https://github.com/icsi-berkeley/ros_catkin_ecg_ws/blob/master/README.md). 

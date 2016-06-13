@@ -61,3 +61,11 @@ The ECG Framework repository contains code for the core modules of our NLU syste
 See [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts) for information on running the system; [this section](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Scripts#visualizing-n-tuples) explicitly covers the scripts required to view JSON n-tuples. 
 
 For a general wiki on the framework, see [here](https://github.com/icsi-berkeley/ecg_framework_code/wiki). 
+
+# Using a Text-Based Robot Demo
+
+# Using a Simulated Robot Demo
+
+## Morse
+
+## ROS

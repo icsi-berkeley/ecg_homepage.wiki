@@ -83,6 +83,10 @@ If you're interested in using this, you'll need at least the following three rep
 
 The [instructions here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo) provide an overview for installing, setting up, and running the demo.
 
+Like with the `ecg_framework_code`, you'll want to manually add this to your path:
+
+`export PYTHONPATH = {PATH_TO_ROBOT_CODE}/src/main:{$PYTHONPATH}`
+
 # Using a Simulated Robot Demo
 
 We have also used this NLU system for a simulated robot demo ([video](https://www.youtube.com/watch?v=mffl4-FqZaU)). The bulk of this work was done using the Morse robotics simulator, but we have also implemented a version in ROS.

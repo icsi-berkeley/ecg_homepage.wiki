@@ -1,3 +1,13 @@
+Contact: <seantrott@icsi.berkeley.edu>
+
+***
+
+# Getting Started
+
+Check out the [getting started page](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started) for tips on what repositories you'll need for different purposes.
+
+**Disclaimer**: Our system does rely on several other software packages. All system requirements are listed in the respective repositories. Although we've added installation instructions and tips on getting things compatible, we cannot control for version skew / software rot that occurs after the writing of this tutorial. 
+
 # About
 
 Natural Language Understanding (NLU) refers to the machine comprehension of language without human intervention; the machine receives language as input, and produces some action as output. The type of action ranges from robots carrying out a task [(Trott, Appriou, Feldman, & Janin, 2015)](ftp://ftp.icsi.berkeley.edu/pub/feldman/AI-HRI.pdf) to a machine performing metaphor analysis and inference about economic policies [(Narayanan 1997)](http://www1.icsi.berkeley.edu/~snarayan/thesis.pdf). 

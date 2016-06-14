@@ -87,6 +87,8 @@ Like with the `ecg_framework_code`, you'll want to manually add this to your pat
 
 `export PYTHONPATH = {PATH_TO_ROBOT_CODE}/src/main:{$PYTHONPATH}`
 
+**NOTE**: If you don't want to install each repository separately, we suggest you use the [**ecg_interface** repository](https://github.com/icsi-berkeley/ecg_interface), which contains the others as submodules. Follow the instructions in the README for installation.
+
 # Using a Simulated Robot Demo
 
 We have also used this NLU system for a simulated robot demo ([video](https://www.youtube.com/watch?v=mffl4-FqZaU)). The bulk of this work was done using the Morse robotics simulator, but we have also implemented a version in ROS.

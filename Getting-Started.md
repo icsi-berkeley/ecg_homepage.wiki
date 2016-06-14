@@ -103,4 +103,4 @@ If you're interested in running the system with the Morse simulator, you'll want
 
 ## ROS
 
-For information on how to install and run our ROS demo, check out [these instructions](https://github.com/icsi-berkeley/ros_catkin_ecg_ws/blob/master/README.md). Note that these instructions include the installation of [ecg_interface](https://github.com/icsi-berkeley/ecg_interface), which includes the `ecg_framework_code`, `ecg_grammars`, and `ecg_robot_code` directories (but does not include `ecg_workbench_release`). 
+For information on how to install and run our ROS demo, check out [these instructions](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo). Note that these instructions include the installation of [ecg_interface](https://github.com/icsi-berkeley/ecg_interface), which includes the `ecg_framework_code`, `ecg_grammars`, and `ecg_robot_code` directories (but does not include `ecg_workbench_release`). 

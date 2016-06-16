@@ -8,6 +8,7 @@ Depending on your interests, you'll need to download/clone different repositorie
 * [Viewing N-tuples](#viewing-n-tuples-from-existing-grammars)
 * [Text-based Robot Demo](#using-a-text-based-robot-demo)
 * [Simulated Robot Demo](#using-a-simulated-robot-demo)
+* [Integrating to a New Product](#integrating-to-a-new-product)
 
 ***
 
@@ -106,3 +107,8 @@ If you're interested in running the system with the Morse simulator, you'll want
 ## ROS
 
 For information on how to install and run our ROS demo, check out [these instructions](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo). Note that these instructions include the installation of [ecg_interface](https://github.com/icsi-berkeley/ecg_interface), which includes the `ecg_framework_code`, `ecg_grammars`, and `ecg_robot_code` directories (but does not include `ecg_workbench_release`). 
+
+
+# Integrating to a New Product
+
+Ultimately, it's possible that you are interested in adapting the NLU system to an entirely new application. Part of the fundamental motivation for this research is to facilitate relatively simple re-targeting of a language understanding system to new domains. We have done this between Morse and ROS (see above), which are both in the "robotics" domain, and are working on an implementation for Starcraft, which is both a new domain and a new application. 

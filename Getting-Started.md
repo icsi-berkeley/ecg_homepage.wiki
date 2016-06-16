@@ -112,3 +112,5 @@ For information on how to install and run our ROS demo, check out [these instruc
 # Integrating to a New Product
 
 Ultimately, it's possible that you are interested in adapting the NLU system to an entirely new application. Part of the fundamental motivation for this research is to facilitate relatively simple re-targeting of a language understanding system to new domains. We have done this between Morse and ROS (see above), which are both in the "robotics" domain, and are working on an implementation for Starcraft, which is both a new domain and a new application. 
+
+[Click here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Tutorial:-Retargeting) for a tutorial on retargeting this system to a new application.

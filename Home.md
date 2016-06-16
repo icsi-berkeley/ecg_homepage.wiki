@@ -18,7 +18,10 @@ We have devolped a general, modular system for natural language understanding (s
 
 # Tutorials
 
-TBD
+* [Text-based Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo)
+* [Morse Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo)  
+* [ROS Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo)    
+* ECG Workbench tutorial (TBD)
 
 # ECG Framework
 

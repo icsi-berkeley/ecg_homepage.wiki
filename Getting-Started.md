@@ -2,7 +2,7 @@ contact: <seantrott@icsi.berkeley.edu>
 
 ***
 
-Depending on your interests, you'll need to download/clone different repositories of the [general ECG system](https://github.com/icsi-berkeley/ecg_homepage/wiki). This page attempts to enumerate the main interests, as well as the required repositories and dependencies for each.
+Depending on your interests, you'll need to download/clone different repositories of the [general ECG system](https://github.com/icsi-berkeley/ecg_homepage/wiki). This page attempts to describe the main interests, as well as the required repositories and dependencies for each.
 
 * [Grammar Design](#grammar-design-and-viewing-semantic-specifications)
 * [Viewing N-tuples](#viewing-n-tuples-from-existing-grammars)

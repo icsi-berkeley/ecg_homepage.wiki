@@ -32,7 +32,7 @@ This will create a new folder called `ecg_grammars` on your machine, located in 
 
 ### ECG Workbench
 
-The ECG Workbench is a tool for editing ECG grammars and visualizing SemSpecs (more info [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki)). To clone this repository, navigate to the directory of your choice (ideally the same directory in which you'll cloned the _ecg_grammars_ repository) and enter this command:
+The ECG Workbench is a tool for editing ECG grammars and visualizing SemSpecs (more info [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki)). To clone this repository, navigate to the directory of your choice (ideally the same directory in which you cloned the _ecg_grammars_ repository) and enter this command:
 
 `git clone https://github.com/icsi-berkeley/ecg_workbench_release.git`
 

@@ -16,6 +16,10 @@ We have devolped a general, modular system for natural language understanding (s
 
 ![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)
 
+# Policies
+
+If you make a change to the core API, and think it should be integrated into the framework, please submit a pull request, and the repository owner can review it.
+
 # Tutorials
 
 * [Text-based Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo)

@@ -43,4 +43,10 @@ We have devolped a general, modular system for natural language understanding (s
 * [Repository link](https://github.com/icsi-berkeley/ecg_robot_code)
 * [Wiki link](https://github.com/icsi-berkeley/ecg_robot_code/wiki)
 
+# FrameNet
+
+We have also collaborated with the folks at FrameNet (https://framenet.icsi.berkeley.edu/fndrupal/) to build a system that can automatically hypothesize ECG constructions and schemas from FrameNet data. 
+
+* [Repository Link](https://github.com/icsi-berkeley/framenet)
+* [Querying Tutorial Link](https://github.com/icsi-berkeley/framenet/wiki/FrameNet-Querying-Tutorial)
 

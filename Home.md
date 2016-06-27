@@ -16,6 +16,13 @@ We have devolped a general, modular system for natural language understanding (s
 
 ![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)
 
+## Papers
+
+* [Integration-Friendly System for Natural Language Understanding](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)  
+* [Exploiting Deep Semantics for HRI](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2-16_ExploitingDeepSemantics.pdf)  
+* [Recognizing Intentions from Natural Language](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf)  
+
+
 # Policies
 
 If you make a change to the core API, and think it should be integrated into the framework, please submit a pull request, and the repository owner can review it.

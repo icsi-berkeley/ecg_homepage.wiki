@@ -137,6 +137,8 @@ In the below, replace e.g. OSX_ELCAPITAN with the version you want.
     chmod uog+x online2-wav-nnet2-latgen-faster
     export PATH=$asrdir:$PATH
 
+Finally, you need to have the program `sox` installed. It's an open source audio processing package available at http://sox.sourceforge.net. As usual for open source software, it's easiest to install it with a package manage (e.g. `brew install sox` or `apt-get install sox`).
+
 At this point, you should be able to run `speechagent.py`, which came packaged in the ecg-framework repository.
 
     speechagent.py -asr $asrdir

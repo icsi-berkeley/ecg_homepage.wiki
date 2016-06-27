@@ -9,6 +9,7 @@ Depending on your interests, you'll need to download/clone different repositorie
 * [Text-based Robot Demo](#using-a-text-based-robot-demo)
 * [Simulated Robot Demo](#using-a-simulated-robot-demo)
 * [Integrating to a New Product](#integrating-to-a-new-product)
+* [Installing and Running Speech Recognition](#installing-and-running-speech-recognition)
 
 ***
 
@@ -114,3 +115,28 @@ For information on how to install and run our ROS demo, check out [these instruc
 Ultimately, it's possible that you are interested in adapting the NLU system to an entirely new application. Part of the fundamental motivation for this research is to facilitate relatively simple re-targeting of a language understanding system to new domains. We have done this between Morse and ROS (see above), which are both in the "robotics" domain, and are working on an implementation for Starcraft, which is both a new domain and a new application. 
 
 [Click here](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Tutorial:-Retargeting) for a tutorial on retargeting this system to a new application.
+
+# Installing and Running Speech Recognition
+
+We've integrated the [Kaldi](http://kaldi-asr.org) open source speech recognition toolkit to allow you to speak commands to an autonomous system. It's in the preliminary stages, but we have some files available for experimentation with the Robots demo.
+
+To begin, you will have to download speech recognition models. In the instructions below, replace the single instance of `/path/to/directory` with a path to where you want to store the models. The models take about 600M.
+
+    asrdir=/path/to/directory 
+    mkdir -p $asrdir
+    cd $asrdir
+    wget https://github.com/icsi-berkeley/ecg_asr/releases/download/alpha1/asr_models_20160627.tar.gz -O - | tar xvzf -
+    cp online_nnet2_decoding.conf online_nnet2_decoding.conf.orig
+    sed s:/t/janin/ecg/asr/:$(pwd)/: < online_nnet2_decoding.conf.orig > online_nnet2_decoding.conf
+
+Next, you'll need to install Kaldi. They've packaged it up to be fairly easy to install for an experienced unix-ish programmer, but it's quite big. You only need a single program, called `online2-wav-nnet2-latgen-faster`, so, for your convenience, we've generated precompiled binaries for a few platforms. Note that these will likely become out of date in the future, and we do not intend to provide binaries for additional platforms. See http://kaldi-asr.org for how to install Kaldi yourself.
+
+In the below, replace e.g. OSX_ELCAPITAN with the version you want.
+
+    wget https://github.com/icsi-berkeley/ecg_asr/releases/download/alpha1/online2-wav-nnet2-latgen-faster_OSX_ELCAPITAN -O online2-wav-nnet2-latgen-faster
+    chmod uog+x online2-wav-nnet2-latgen-faster
+    export PATH=$asrdir:$PATH
+
+At this point, you should be able to run `speechagent.py`, which came packaged in the ecg-framework repository.
+
+    speechagent.py -asr $asrdir

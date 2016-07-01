@@ -129,6 +129,8 @@ To begin, you will have to download speech recognition models. In the instructio
     cp online_nnet2_decoding.conf online_nnet2_decoding.conf.orig
     sed s:/t/janin/ecg/asr/:$(pwd)/: < online_nnet2_decoding.conf.orig > online_nnet2_decoding.conf
 
+You might need to set $asrdir in your .bash_profile.
+
 Next, you'll need to install Kaldi. They've packaged it up to be fairly easy to install for an experienced unix-ish programmer, but it's quite big. You only need a single program, called `online2-wav-nnet2-latgen-faster`, so, for your convenience, we've generated precompiled binaries for a few platforms. Note that these will likely become out of date in the future, and we do not intend to provide binaries for additional platforms. See http://kaldi-asr.org for how to install Kaldi yourself.
 
 As of June 2016, we have three versions available: `OSX_ELCAPITAN` is for Macintosh OS X 10.11 "El Capitan"; `LINUX_GLIBC_2.23` is for reasonably recent versions of Linux; `LINUX_GLIBC_2.12` if for older versions of Linux.

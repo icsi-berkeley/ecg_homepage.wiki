@@ -16,6 +16,8 @@ We have devolped a general, modular system for natural language understanding (s
 
 ![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)
 
+**NOTE**: 
+
 ## Papers
 
 * [Integration-Friendly System for Natural Language Understanding](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)  

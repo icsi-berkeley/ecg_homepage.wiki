@@ -21,6 +21,8 @@ We have devolped a general, modular system for natural language understanding (s
 * [Integration-Friendly System for Natural Language Understanding](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)  
 * [Exploiting Deep Semantics for HRI](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2-16_ExploitingDeepSemantics.pdf)  
 * [Recognizing Intentions from Natural Language](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf)  
+* [Natural Language Understanding and Communication for Multi-Agent Systems](ftp://ftp.icsi.berkeley.edu/pub/feldman/AI-HRI.pdf)
+* [Natural Language for Human Robot Interaction](https://www.icsi.berkeley.edu/pubs/ai/naturallanguage15.pdf)
 
 **NOTE**: Some of the papers use slightly different terminology and system diagrams, but the underlying structure and system flow is the same. For example, we are moving towards using the word "ActSpec" (Action Specification) instead of "n-tuple", since it is more informative, but the function is the same.
 

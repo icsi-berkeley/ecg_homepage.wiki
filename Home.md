@@ -1,4 +1,5 @@
-Contact: <seantrott@icsi.berkeley.edu>
+Contact: seantrott at icsi.berkeley.edu
+Contact: vivek at berkeley.edu
 
 ***
 

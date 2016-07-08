@@ -31,7 +31,7 @@ If you've modified the repository in any way, this could raise a "conflict" erro
 
 ### Stashing
 
-If you make changes to the repository, but they are minor and you don't care about saving them, then you can stash them. This will override the changes with the new remote updates. Enter:
+If you make changes to the repository, but they are minor and you don't care about saving them, then you can stash them. This will override your changes with the new remote updates. Enter:
 
 `git stash`
 

@@ -16,7 +16,7 @@ One central function of this release is the ability to view, test, and modify EC
 
 The result of a successful analysis is a complex linked conceptual structure called the Semantic Specification (SemSpec) \<ref\>. This was the extent of earlier ECG systems and, for many linguistics purposes, the grammar and the resulting SemSpecs after analysis suffice. ECG2 significantly extends the scope of NLU, but all further processing depends on these SemSpecs. Figure X is an overview of the full ECG2 framework; the left side is called the Language Side and shows the Analyzer and SemSpec. The workbench is a separate tool, but is tightly integrated for debugging.
 
-[Figure](!https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/diagram.png)
+![Figure](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/diagram.png)
 
  As is well known, natural language almost always underspecifies the meaning of an utterance in context. From the outset, an ECG SemSpec was designed to capture all the meaning relations expressed in an utterance, but to leave open those that are not expressed. Of course, some meanings can only be determined by background, goals, and context. Crucially, the ECG2 framework of Figure X <insert picture ref> assumes that an NLU product is focused on some background, goals, and context. For concreteness, think of an NLU system for controlling a (simulated) robot ([Video link](https://www.youtube.com/watch?v=mffl4-FqZaU), [wiki link](https://github.com/icsi-berkeley/ecg_robot_code/wiki)).  The right side of Figure X, is called the App side and, in the robot case, would include a robot API and a robotics oriented Problem Solver, perhaps with a path planner.
 

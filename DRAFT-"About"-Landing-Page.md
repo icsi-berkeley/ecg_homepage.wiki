@@ -39,4 +39,4 @@ In addition to these various components, the release includes code and documenta
           Phys Life Rev, 2010 Dec;7(4):385-410. doi: 10.1016/j.plrev.2010.06.006
 3. <a name="ecg"></a>Embodied Construction Grammar    Feldman,J.  Dodge,E.  and Bryant, J. 
 [The Oxford Handbook of Linguistic Analysis](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199544004.001.0001/oxfordhb-9780199544004)  Edited by Bernd Heine and Heiko Narrog  Oxford, 2009
-4. <a name="nyc"></a> [Recognizing Intentions from Natural Language](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf)
+4. <a name="nyc"></a>[Recognizing Intentions from Natural Language](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf)

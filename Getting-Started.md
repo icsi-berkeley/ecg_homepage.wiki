@@ -5,7 +5,7 @@ contact: <seantrott@icsi.berkeley.edu>
 Depending on your interests, you'll need to download/clone different repositories of the [general ECG system](https://github.com/icsi-berkeley/ecg_homepage/wiki). This page attempts to describe the main interests, as well as the required repositories and dependencies for each.
 
 * [Grammar Design](#grammar-design-and-viewing-semantic-specifications)
-* [Viewing N-tuples](#viewing-n-tuples-from-existing-grammars)
+* [Viewing ActSpecs](#viewing-actspecs-from-existing-grammars)
 * [Text-based Robot Demo](#using-a-text-based-robot-demo)
 * [Simulated Robot Demo](#using-a-simulated-robot-demo)
 * [Integrating to a New Product](#integrating-to-a-new-product)
@@ -47,7 +47,7 @@ In the `ecg_workbench_release` folder, open up the `workbench` directory, and th
 
 For more information about using the ECG Workbench and viewing SemSpecs, check out [additional documentation](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Viewing-SemSpecs).
 
-# Viewing N-tuples from Existing Grammars
+# Viewing ActSpecs from Existing Grammars
 
 If your primary interest is in viewing the n-tuple data structure, which is the foundational communication paradigm for our [natural language understanding system](https://github.com/icsi-berkeley/ecg_framework_code/wiki), then you will need at least:
 

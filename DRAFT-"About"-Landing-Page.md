@@ -30,7 +30,7 @@ In addition to these various components, the release includes code and documenta
 
 
 ## References
-1. <a name="book"></a>Feldman, J. ____From Molecule to Metaphor: A Neural Theory of Language____, 2005, MIT Press.
+1. <a name="book"></a>Feldman, J. _From Molecule to Metaphor: A Neural Theory of Language_, 2005, MIT Press.
 2. <a name="pol"></a>Feldman, J.  Embodied language, best-fit analysis, and formal compositionality.
           Phys Life Rev, 2010 Dec;7(4):385-410. doi: 10.1016/j.plrev.2010.06.006
 3. <a name="ecg"></a>Embodied Construction Grammar    Feldman,J.  Dodge,E.  and Bryant, J. 

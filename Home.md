@@ -1,23 +1,51 @@
-Contact: seantrott at icsi.berkeley.edu
 Contact: vivek.raghuram at berkeley.edu
 
 ***
 
-# Getting Started
-
-Check out the [getting started page](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started) for tips on what repositories you'll need for different purposes.
-
-**Disclaimer**: Our system does rely on several other software packages. All system requirements are listed in the respective repositories. Although we've added installation instructions and tips on getting things compatible, we cannot control for version skew / software rot that occurs after the writing of this tutorial. 
-
 # About
 
-Natural Language Understanding (NLU) refers to the machine comprehension of language without human intervention; the machine receives language as input, and produces some action as output. The type of action ranges from robots carrying out a task [(Trott, Appriou, Feldman, & Janin, 2015)](ftp://ftp.icsi.berkeley.edu/pub/feldman/AI-HRI.pdf) to a machine performing metaphor analysis and inference about economic policies [(Narayanan 1997)](http://www1.icsi.berkeley.edu/~snarayan/thesis.pdf). 
+This is the first public release of the full ECG2 system from the NTL/ECG project. We had a previous Github release consisting only of an earlier version of the ECG Workbench that is now deprecated. The project has been active for 30 years at ICSI and UC Berkeley and builds on findings from several disciplines and myriad research efforts [\[1\]](#user-content-book). The core goal of NTL/ECG is a better understanding of language and thought, its realization in our brains, and how these insights can be applied clinically and in intelligent systems.
 
-We have devolped a general, modular system for natural language understanding (see below). The **language-side** (left-hand side) receives language as input, and produces a structured semantic representation of language called an **n-tuple**. This **n-tuple** is sent to the **action-side** (right-hand side), which uses it to carry out some sort of task for a given application. Although the nature of the task (and the corresponding API call) is dependent on the application, we believe the system is generalizable across domains, and can be retargeted with minimal additions to the **language-side**. 
+This Github release includes interoperable grammars and code for a range of “products” and documentation on how to use and expand these capabilities. All of this depends on a number of linguistic, neural, and computational principles that appear to be necessary for our ambitious goals. We see no way to approach these goals with tabula rasa machine learning techniques.
 
-![System Architecture](https://github.com/icsi-berkeley/homepage/blob/master/docs/diagram.png)
+The term ECG stands for Embodied Construction Grammar. In general, [construction grammars (CxG)](https://en.wikipedia.org/wiki/Construction_grammar) are characterized by describing language as [form, meaning] pairs at all levels, ranging from phonology and morphology, through syntax and semantics to discourse and beyond. A crucial criterion is that all levels should be coherently combined to yield **conceptual compositionality**, in contrast to the traditional lexical compositionality [\[2\]](#user-content-pol). 
+ 
+ECG [\[3\]](#user-content-ecg) extends the scope of general CxG to include a well defined semantic formalism for expressing the meaning “pole” of [form, meaning] pairs. The ECG formalism is based on **Schemas**, largely motivated by [Cognitive Linguistics](http://www.cognitivelinguistics.org/) and a related computational realization of CxG **Constructions**. Importantly, this semantic formalism focuses on action and simulation as opposed to the traditional identification of meaning with “truth”.
 
-## Papers
+Following results from the Neural Theory of Language (NTL) [\[1\]](#user-content-book), many of the schemas in an ECG grammar are symbolic descriptions of putative conceptual universals of perception, action, and thought. These are postulated to be encoded neurally and are largely shared because of our common physiology and requirements for functioning in the physical and social world. Other universal schemas capture regularities of language processing and are also shared across grammars. In this release, the grammar [Core.grm](https://github.com/icsi-berkeley/ecg_grammars/tree/master/core) contains the schemas (and constructions) suggested as a starting point for new grammars.
+
+Of course, there are also schemas and constructions that are specialized to a particular language, culture, or domain. For historical reasons, domain specific content schemas are also called (Fillmore) [Frames](https://framenet.icsi.berkeley.edu/fndrupal/).  Again, our task criteria require conceptual compositionality across universal and specialized schemas and constructions. The [CompRobots.grm grammar](https://github.com/icsi-berkeley/ecg_grammars/tree/master/compRobots) is an extension of Core.grm to the domain of (simulated) robotics.
+
+One central function of this release is the ability to view, test, and modify ECG grammars. This was the main purpose of the previous (deprecated) release, but this version has been refactored and significantly improved. Information on how to download and use this capability is available [[here|Getting Started]]. The key components are the [ECG Workbench](https://github.com/icsi-berkeley/ecg_workbench_release) and the Analyzer [\[3\]](#user-content-ecg).  The workbench (WB) is an [Eclipse Rich-Client-Platform (RCP)](https://wiki.eclipse.org/Rich_Client_Platform) based project editor with a number of grammar-specific capabilities, including the ability to analyze input sentences against a grammar, such as CompRobots. A tutorial on WB use is available [here](https://github.com/icsi-berkeley/ecg_workbench_release/wiki). 
+
+The result of a successful analysis is a complex linked conceptual structure called the Semantic Specification (SemSpec) [\[3\]](#user-content-ecg). This was the extent of earlier ECG systems and, for many linguistics purposes, the grammar and the resulting SemSpecs after analysis suffice. ECG2 significantly extends the scope of NLU, but all further processing depends on these SemSpecs. Figure 1 is an overview of the full ECG2 framework; the left side is called the Language Side and shows the Analyzer and SemSpec. The workbench is a separate tool, but is tightly integrated for debugging.
+
+<p align="center">
+<img src="https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/diagram.png">
+<br>
+<strong>Figure 1</strong>
+</p>
+
+As is well known, natural language almost always underspecifies the meaning of an utterance in context. From the outset, an ECG SemSpec was designed to capture all the meaning relations expressed in an utterance, but to leave open those that are not expressed. Of course, some meanings can only be determined by background, goals, and context. Crucially, the ECG2 framework of Figure 1 assumes that an NLU product is focused on some background, goals, and context. For concreteness, think of an NLU system for controlling a (simulated) robot ([video](https://www.youtube.com/watch?v=mffl4-FqZaU), [wiki](https://github.com/icsi-berkeley/ecg_robot_code/wiki)).  The right side of Figure 1, is called the App side and, in the robot case, would include a robot API and a robotics oriented Problem Solver, perhaps with a path planner.
+
+So, the central problem of ECG2 is how to couple a general deep analysis Natural Language capability with specific context and goals. One key step is the introduction of an Action Specification (ActSpec) formalism. This  is encoded as (JSON) general feature structures and was called “N-tuples” in some publications. Another basic ability of the framework is to view the ActSpecs that result from the successful analysis of an input. A description of how to do this is available [here](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started#viewing-actspecs-from-existing-grammars).
+
+Since the analysis is task-independent and the ActSpec is task-dependent, there needs to be a program (the Specializer) that traverses the SemSpec and outputs appropriate ActSpecs (N-tuples), as depicted in the bottom middle of Figure 1. The framework makes it easy to work separately on the language and app side of a project, using ActSpecs as the link. Looking ahead, building an NLU product for a new domain requires defining the shared vocabulary (ontology) and ActSpec templates for the new task. There are workbench tools to help.
+
+A good next step would be to run the Text-based Robot Demo, as described [here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo). This extends the product to produce a text version of the basic robot simulation. Its main advantage is that it does not require installing a robot API or simulator, which can be tricky. Another requirement of an ECG2 NLU system is that it be able to operate without human intervention, for example in an automated car. The text-based system also illustrates the ability of the Problem Solver to detect errors and carry out clarification dialogs as discussed [here](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf). Instructions for installing a ROS or Morse robot module can be found at [here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo) and [here](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo).
+
+In addition to these various components, the release includes code and documentation for the [ECG2 **framework**](https://github.com/icsi-berkeley/ecg_framework_code/wiki) that ties it all together. There is a good description of the system design in [this paper](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf). As a starting point for new products, the release includes a Core framework that has simple versions of all the components along the bottom of Figure 1. 
+
+## References
+1. <a name="book"></a>Feldman, J. _From Molecule to Metaphor: A Neural Theory of Language_, 2005, MIT Press.
+2. <a name="pol"></a>Feldman, J.  Embodied language, best-fit analysis, and formal compositionality.
+          Phys Life Rev, 2010 Dec;7(4):385-410. doi: 10.1016/j.plrev.2010.06.006
+3. <a name="ecg"></a>Embodied Construction Grammar    Feldman,J.  Dodge,E.  and Bryant, J. 
+[The Oxford Handbook of Linguistic Analysis](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199544004.001.0001/oxfordhb-9780199544004)  Edited by Bernd Heine and Heiko Narrog  Oxford, 2009
+//4. <a name="thesis"></a>Insert Bryant Thesis here
+
+
+## Paper Links
 
 * [Integration-Friendly System for Natural Language Understanding](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)  
 * [Exploiting Deep Semantics for HRI](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2-16_ExploitingDeepSemantics.pdf)  
@@ -26,6 +54,12 @@ We have devolped a general, modular system for natural language understanding (s
 * [Natural Language for Human Robot Interaction](https://www.icsi.berkeley.edu/pubs/ai/naturallanguage15.pdf)
 
 **NOTE**: Some of the papers use slightly different terminology and system diagrams, but the underlying structure and system flow is the same. For example, we are moving towards using the word "ActSpec" (Action Specification) instead of "n-tuple", since it is more informative, but the function is the same.
+
+# Getting Started
+
+Check out the [getting started page](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started) for tips on what repositories you'll need for different purposes.
+
+**Disclaimer**: Our system does rely on several other software packages. All system requirements are listed in the respective repositories. Although we've added installation instructions and tips on getting things compatible, we cannot control for version skew / software rot that occurs after the writing of this tutorial.
 
 # Policies
 
@@ -36,7 +70,7 @@ If you make a change to the core API, and think it should be integrated into the
 * [Text-based Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Text-Based-Demo)
 * [Morse Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo)  
 * [ROS Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo)    
-* ECG Workbench tutorial (TBD)
+* [ECG Workbench tutorial](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Tutorial)
 
 # ECG Framework
 
@@ -65,4 +99,3 @@ We have also collaborated with the folks at FrameNet (https://framenet.icsi.berk
 * [Repository Link](https://github.com/icsi-berkeley/framenet)
 * [Querying Tutorial Link](https://github.com/icsi-berkeley/framenet/wiki/FrameNet-Querying-Tutorial)
 * FrameNet+ECG (Tutorial TBD, some documentation in code)
-

@@ -1,4 +1,3 @@
-# Glossary
 <p align="center">
 <img src="https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/diagram.png">
 <br>

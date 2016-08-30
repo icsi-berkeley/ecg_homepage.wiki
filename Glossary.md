@@ -28,7 +28,7 @@
 
 <a name="book"></a>**Token**: ECG2 grammars use a standard type/token mechanism – For example:”box” is a token of type: ContainerNoun. These correspondences are specified with the [Token Tool](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Token-Tool).
 
-<a name="transport"></a>**Transport**: The system level communication mechanism, described in the [wiki](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Transport-Documentation) and [this paper]((https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)).
+<a name="transport"></a>**Transport**: The system level communication mechanism, described in the [wiki](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Transport-Documentation) and [this paper](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf).
 
 <a name="uiagent"></a>**UI-Agent**: This agent encapsulates the Language side (left side of Figure 1) of an ECG product. There are extensive descriptions in the [WorkBench tutorial](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Tutorial) and the [Language-side wiki](https://github.com/icsi-berkeley/ecg_framework_code/wiki/Core-Language-Modules).
 

@@ -42,13 +42,14 @@ In addition to these various components, the release includes code and documenta
           Phys Life Rev, 2010 Dec;7(4):385-410. doi: 10.1016/j.plrev.2010.06.006
 3. <a name="ecg"></a>Embodied Construction Grammar    Feldman,J.  Dodge,E.  and Bryant, J. 
 [The Oxford Handbook of Linguistic Analysis](http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199544004.001.0001/oxfordhb-9780199544004)  Edited by Bernd Heine and Heiko Narrog  Oxford, 2009
-//4. <a name="thesis"></a>Insert Bryant Thesis here
+4. <a name="thesis"></a> Bryant, John Edward. [Best-fit constructional analysis](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-100.html)., 2008.
 
 
 ## Paper Links
 
-* [Integration-Friendly System for Natural Language Understanding](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2016_ApplicationNLU.pdf)  
-* [Exploiting Deep Semantics for HRI](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/EppeEtAl2-16_ExploitingDeepSemantics.pdf)  
+* [Processing Natural Language About Ongoing Actions](http://arxiv.org/abs/1607.06875)
+* [Integration-Friendly System for Natural Language Understanding](http://publications.eppe.eu/Eppe_etal_GCAI2016-ECG-Framework.pdf)  
+* [Exploiting Deep Semantics for HRI](http://publications.eppe.eu/Eppe-etal_IROS-Confernence_2016.pdf)  
 * [Recognizing Intentions from Natural Language](https://github.com/icsi-berkeley/ecg_homepage/blob/master/docs/TrottEtAl2016_Intentions.pdf)  
 * [Natural Language Understanding and Communication for Multi-Agent Systems](ftp://ftp.icsi.berkeley.edu/pub/feldman/AI-HRI.pdf)
 * [Natural Language for Human Robot Interaction](https://www.icsi.berkeley.edu/pubs/ai/naturallanguage15.pdf)

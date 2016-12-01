@@ -1,4 +1,9 @@
-Contact: vivek.raghuram at berkeley.edu
+Contact: vivek.raghuram@berkeley.edu
+
+* [About](#about)
+* [Policies](#policies)
+* [Navigating the Project](#navigating-the-project)
+* [Tutorials](#tutorials)
 
 ***
 
@@ -56,15 +61,38 @@ In addition to these various components, the release includes code and documenta
 
 **NOTE**: Some of the papers use slightly different terminology and system diagrams, but the underlying structure and system flow is the same. For example, we are moving towards using the word "ActSpec" (Action Specification) instead of "n-tuple", since it is more informative, but the function is the same.
 
-# Getting Started
-
-Check out the [getting started page](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started) for tips on what repositories you'll need for different purposes.
-
-**Disclaimer**: Our system does rely on several other software packages. All system requirements are listed in the respective repositories. Although we've added installation instructions and tips on getting things compatible, we cannot control for version skew / software rot that occurs after the writing of this tutorial.
-
 # Policies
 
 If you make a change to the core API, and think it should be integrated into the framework, please submit a pull request, and the repository owner can review it.
+
+# Navigating the Project
+These are some of the important repositories that compose the ECG2 system and related demos. You'll need to download some or all of these. Please view the [getting started page](https://github.com/icsi-berkeley/ecg_homepage/wiki/Getting-Started) for general installation information or follow one of the [tutorials](#tutorials). Each repository's wiki will have more information about the each repository.
+
+**Disclaimer**: Our system does rely on several other software packages. All system requirements are listed in the respective repositories. Although we've added installation instructions and tips on getting things compatible, we cannot control for version skew / software rot that occurs after the writing of this tutorial.
+
+## ECG Framework
+The `ecg_framework_code` repository contains code for the core modules of the general NLU system. These modules are all implemented to facilitate easy retargeting of the system to new application domains. Even without retargeting, the core modules function as an integrated starter application. The wiki gives an overview of the various components of the system as well as tutorials regarding how to run it.
+
+* [Repository link](https://github.com/icsi-berkeley/ecg_framework_code)
+* [Wiki link](https://github.com/icsi-berkeley/ecg_framework_code/wiki)
+
+## ECG Grammars
+The `ecg_grammars` repository contains both a core grammar that can be used to develop new grammars as well as the grammars used for many of the projects and demos based on ECG. The wiki gives an overview of embodied construction grammars. 
+
+* [Repository link](https://github.com/icsi-berkeley/ecg_grammars)
+* [Wiki link](https://github.com/icsi-berkeley/ecg_grammars/wiki)
+
+## ECG Workbench
+The ECG Workbench is a tool for viewing and editing ECG grammars, analyzing and parsing sentences using the ECG Analyzer, performing evaluation metrics on a grammar using the Sentence Test Runner View and linking vocabulary and ontologies between the language and action sides using the Token Tool. The wiki contains a tutorial on how to use the ECG Workbench.
+
+* [Repository link](https://github.com/icsi-berkeley/workbench-release)
+* [Wiki link](https://github.com/icsi-berkeley/workbench-release/wiki)
+
+## ECG Robot Demo
+The `ecg_robot_code` repository contains code for controlling MORSE and ROS robots through natural language. The wiki contains tutorials for running both the ROS and MORSE demos as well as a text-based robot demo.
+
+* [Repository link](https://github.com/icsi-berkeley/ecg_robot_code)
+* [Wiki link](https://github.com/icsi-berkeley/ecg_robot_code/wiki)
 
 # Tutorials
 
@@ -72,26 +100,6 @@ If you make a change to the core API, and think it should be integrated into the
 * [Morse Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Morse-Demo)  
 * [ROS Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo)    
 * [ECG Workbench tutorial](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Tutorial)
-
-# ECG Framework
-
-* [Repository link](https://github.com/icsi-berkeley/ecg_framework_code)
-* [Wiki link](https://github.com/icsi-berkeley/ecg_framework_code/wiki)
-
-# ECG Grammars
-
-* [Repository link](https://github.com/icsi-berkeley/ecg_grammars)
-* [Wiki link](https://github.com/icsi-berkeley/ecg_grammars/wiki)
-
-# ECG Workbench
-
-* [Repository link](https://github.com/icsi-berkeley/workbench-release)
-* [Wiki link](https://github.com/icsi-berkeley/workbench-release/wiki)
-
-# ECG Robot Demo
-
-* [Repository link](https://github.com/icsi-berkeley/ecg_robot_code)
-* [Wiki link](https://github.com/icsi-berkeley/ecg_robot_code/wiki)
 
 # FrameNet
 

@@ -1,4 +1,4 @@
-contact: <seantrott@icsi.berkeley.edu>
+contact: <vivek.raghuram@berkeley.edu>
 
 ***
 

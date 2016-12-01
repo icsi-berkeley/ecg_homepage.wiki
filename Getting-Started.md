@@ -4,6 +4,7 @@ contact: <seantrott@icsi.berkeley.edu>
 
 Depending on your interests, you'll need to download/clone different repositories of the [general ECG system](https://github.com/icsi-berkeley/ecg_homepage/wiki). This page attempts to describe the main interests, as well as the required repositories and dependencies for each.
 
+* [System Requirements](#system-requirements)
 * [Grammar Design](#grammar-design-and-viewing-semantic-specifications)
 * [Viewing ActSpecs](#viewing-actspecs-from-existing-grammars)
 * [Text-based Robot Demo](#using-a-text-based-robot-demo)
@@ -12,6 +13,28 @@ Depending on your interests, you'll need to download/clone different repositorie
 * [Installing and Running Speech Recognition](#installing-and-running-speech-recognition)
 
 ***
+
+# System Requirements
+
+These requirements apply for every part below except Grammar Design. The system has been tested on OSX and Linux environments.
+
+The following packages are required:
+
+* [Python (versions 2.7 and up should work)](https://www.python.org/)
+* [Pyre](https://github.com/zeromq/pyre), a python port of [Zyre](https://github.com/zeromq/zyre): use `pip install https://github.com/zeromq/pyre/archive/master.zip`
+* [Jython](http://www.jython.org), python for the java platform
+* [Six](https://pypi.python.org/pypi/six), a python package for python 2/3 compatibility.
+* Java
+
+You will also need the following repository from GitHub:
+
+* [ECG Framework](https://github.com/icsi-berkeley/ecg_framework_code)
+* [ecg-grammars](https://github.com/icsi-berkeley/ecg-grammars)
+     * **Note**: the `analyzer.sh` script assumes this is installed in the same directory as `ecg_framework_code`
+
+**Note**: Once you clone the repository, you'll also want to set your `PYTHONPATH` in your `bash_profile` to point to:
+
+`{INSTALL_PATH}/ecg_framework_code/src/main`
 
 # Grammar Design and Viewing Semantic Specifications
 

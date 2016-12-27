@@ -1,4 +1,5 @@
-Contact: vivek.raghuram@berkeley.edu
+Contact: vivek.raghuram@berkeley.edu  
+sttrott@ucsd.edu
 
 * [About](#about)
 * [Policies](#policies)

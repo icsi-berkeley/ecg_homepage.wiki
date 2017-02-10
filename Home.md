@@ -102,6 +102,11 @@ The `ecg_robot_code` repository contains code for controlling MORSE and ROS robo
 * [ROS Robot Demo](https://github.com/icsi-berkeley/ecg_robot_code/wiki/Tutorial:-Ros-Demo)    
 * [ECG Workbench tutorial](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Tutorial)
 
+# Videos
+
+* [Morse Robot Demo Video](https://www.youtube.com/watch?v=mffl4-FqZaU)
+* [ROS Robot Demo Video](https://youtu.be/BAqoZEi1IVA?t=3m19s)
+
 # FrameNet
 
 We have also collaborated with the folks at FrameNet (https://framenet.icsi.berkeley.edu/fndrupal/) to build a system that can automatically hypothesize ECG constructions and schemas from FrameNet data. 

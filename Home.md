@@ -5,6 +5,7 @@ sttrott@ucsd.edu
 * [Policies](#policies)
 * [Navigating the Project](#navigating-the-project)
 * [Tutorials](#tutorials)
+* [Videos](#videos)
 
 ***
 

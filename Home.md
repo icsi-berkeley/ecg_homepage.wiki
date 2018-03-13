@@ -8,7 +8,7 @@ sttrott@ucsd.edu
 * [Videos](#videos)
 
 ***
-**On March 16, 2018, changes will be introduced into the core grammar that will likely break compatibility with older application. Please use a release of the grammar dated prior to this change for older applications.**
+**On March 16, 2018, changes will be introduced into the core grammar that will likely break compatibility with older applications. Please use a release of the grammar dated prior to this change for older applications.**
 
 # About
 
